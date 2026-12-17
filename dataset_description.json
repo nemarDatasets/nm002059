@@ -1,0 +1,37 @@
+{
+  "Name": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jarrad A. G. Lum",
+    "Jarrad Mulgrew",
+    "C. N. Moreau",
+    "Lucy A. Leow",
+    "Welber Marinovic",
+    "Aaron T. Hill",
+    "Marc F. Joanisse",
+    "Laura J. Batterink"
+  ],
+  "Acknowledgements": "Data originally deposited on OSF at https://osf.io/vsqht/ by Jarrad Lum. Parent raw EEG at https://osf.io/xk87m/. Converted to BIDS BrainVision for NEMAR.",
+  "HowToAcknowledge": "Please cite Lum et al. (under review) Language, Cognition and Neuroscience, and the OSF deposit https://osf.io/vsqht/.",
+  "ReferencesAndLinks": [
+    "https://osf.io/vsqht/",
+    "https://osf.io/xk87m/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/OSF.IO/VSQHT",
+      "URL": "https://osf.io/vsqht/",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "prb-s3_BIDS_converter",
+      "Version": "1.0",
+      "CodeURL": "https://github.com/nemarDatasets"
+    }
+  ],
+  "Version": "1.0.0"
+}

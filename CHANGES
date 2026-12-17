@@ -1,0 +1,2 @@
+1.0.0 2026-12-17
+  - Initial NEMAR BIDS conversion of OSF 10.17605/OSF.IO/VSQHT (Beta power and phase synchronisation across syllable positions during auditory statistical learning). 20 participants, 20 recordings concatenated from RELAX-cleaned epoched EEGLAB .set files (397 trials per subject, 0.896 s each, 250 Hz, 66 channels) re-written as BrainVision float32 with preserved event markers. Hours measured from headers: 1.98 h.
