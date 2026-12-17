@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jarrad A. G. Lum": {},
+    "Jarrad Mulgrew": {},
+    "C. N. Moreau": {},
+    "Lucy A. Leow": {},
+    "Welber Marinovic": {},
+    "Aaron T. Hill": {},
+    "Marc F. Joanisse": {},
+    "Laura J. Batterink": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/VSQHT",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002059",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002059",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "437 MB (42 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 20 adults who listened to a continuous stream of four trisyllabic words in an auditory statistical learning paradigm, with fixed within-word syllable order and variable between-word transitions. The data were pre-processed with RELAX and converted to continuous BrainVision format. They support analyses of beta power and phase synchronisation across syllable positions. Beta power was greatest at the first syllable of each word and declined across later syllables, while global phase synchronisation did not differ.",
+  "methods_description": "Epoched EEG (66 channels, 250 Hz, 0.896 s epochs) pre-processed with RELAX was concatenated along time into one continuous recording per participant, preserving syllable-onset and eye-blink event codes. Recordings were written as BrainVision files (float32) using MNE-Python and mne-bids, with no additional filtering, resampling, or re-referencing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "statistical learning"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "phase synchronisation"
+    },
+    {
+      "term": "speech segmentation"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    }
+  ],
+  "source_hash": "285edbb7a85c42586773efefa37a8520f04b752ef52c286e83aa0bc0aeb831d6"
+}
