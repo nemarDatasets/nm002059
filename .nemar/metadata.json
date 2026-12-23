@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
+  "description": "A derivative EEG dataset of 20 participants who listened to a continuous stream of four trisyllabic nonsense words during auditory statistical learning. Data were cleaned with RELAX, average-referenced, resampled to 250 Hz and cut into 0.9 s epochs (7717 epochs, about 1.93 h), supporting analysis of beta power and phase synchronisation across syllable positions. The participants correspond to the static visual condition of a parent study.",
+  "methods_description": "The parent study recorded 64-channel EEG with a BioSemi ActiveTwo system at 512 Hz. Source authors cleaned the data with RELAX, resampled to 250 Hz, average-referenced and epoched into 0.9 s segments. Epochs from each file were concatenated into a single BrainVision recording, so the signal is discontinuous at epoch boundaries.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Jarrad A. G. Lum": {},
     "Jarrad Mulgrew": {},
@@ -9,8 +14,36 @@
     "Welber Marinovic": {},
     "Aaron T. Hill": {},
     "Marc F. Joanisse": {},
-    "Laura J. Batterink": {}
+    "Laura J. Batterink": {},
+    "Jarrad Lum": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "statistical learning"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "phase synchronisation"
+    },
+    {
+      "term": "auditory speech segmentation"
+    },
+    {
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/OSF.IO/VSQHT",
@@ -26,16 +59,18 @@
       "identifier": "https://nemar.org/dataset/nm002059",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1162/jocn_a_02079",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "437 MB (42 files)"
   ],
@@ -48,29 +83,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG recordings from 20 adults who listened to a continuous stream of four trisyllabic words in an auditory statistical learning paradigm, with fixed within-word syllable order and variable between-word transitions. The data were pre-processed with RELAX and converted to continuous BrainVision format. They support analyses of beta power and phase synchronisation across syllable positions. Beta power was greatest at the first syllable of each word and declined across later syllables, while global phase synchronisation did not differ.",
-  "methods_description": "Epoched EEG (66 channels, 250 Hz, 0.896 s epochs) pre-processed with RELAX was concatenated along time into one continuous recording per participant, preserving syllable-onset and eye-blink event codes. Recordings were written as BrainVision files (float32) using MNE-Python and mne-bids, with no additional filtering, resampling, or re-referencing.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "statistical learning"
-    },
-    {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "phase synchronisation"
-    },
-    {
-      "term": "speech segmentation"
-    },
-    {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
-    }
-  ],
-  "source_hash": "285edbb7a85c42586773efefa37a8520f04b752ef52c286e83aa0bc0aeb831d6"
+  "source_hash": "a21f4084916ac7b1475a9a12016675f06815c7a43e137f1e20da8e7b255ce57e"
 }
