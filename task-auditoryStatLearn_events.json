@@ -7,13 +7,7 @@
     "Description": "Not defined upstream"
   },
   "trial_type": {
-    "Description": "word_N_onset for codes 112, 110, 105, 111; code_<n> for other numeric codes, whose meaning is not documented upstream; other labels as stored",
-    "Levels": {
-      "word_1_onset": "word 1 onset",
-      "word_2_onset": "word 2 onset",
-      "word_3_onset": "word 3 onset",
-      "word_4_onset": "word 4 onset"
-    }
+    "Description": "word_N_onset for codes 112, 110, 105, 111; code_<n> for other numeric codes, whose meaning is not documented upstream; other labels as stored"
   },
   "value": {
     "Description": "Upstream event code or label. 112, 110, 105 and 111 mark the onsets of the four words (mapping in the upstream script Figure2.m). Other numeric codes and the EyeBlink labels are kept as stored; their meaning is not documented upstream."
