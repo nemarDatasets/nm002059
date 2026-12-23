@@ -7,12 +7,12 @@
     "Description": "Not defined upstream"
   },
   "trial_type": {
-    "Description": "Upstream EEGLAB event type",
+    "Description": "word_N_onset for codes 112, 110, 105, 111; code_<n> for other numeric codes, whose meaning is not documented upstream; other labels as stored",
     "Levels": {
-      "112": "word 1 onset",
-      "110": "word 2 onset",
-      "105": "word 3 onset",
-      "111": "word 4 onset"
+      "word_1_onset": "word 1 onset",
+      "word_2_onset": "word 2 onset",
+      "word_3_onset": "word 3 onset",
+      "word_4_onset": "word 4 onset"
     }
   },
   "value": {
