@@ -63,5 +63,5 @@ P10	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 PO8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 PO4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 O2	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-M1	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-M2	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+M1	MISC	µV	0.0	125.0	Mastoid electrode	250.0	good	n/a
+M2	MISC	µV	0.0	125.0	Mastoid electrode	250.0	good	n/a

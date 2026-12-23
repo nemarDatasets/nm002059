@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.1.0	2026-12-23
+  - events.tsv rebuilt from the upstream EEGLAB event structure: every event at its own latency (version 1.0.0 kept one combined label per epoch).
+  - Sidecars corrected: BioSemi ActiveTwo instead of Brain Products, average reference, M1/M2 as MISC, epoched recording.
+  - Authors set to the creator of the source record; README rewritten (epoch length 0.9 s, hours, ethics); NeuralReport regenerated.
+
+1.0.0	2026-12-17
   - Initial NEMAR BIDS conversion of OSF 10.17605/OSF.IO/VSQHT (Beta power and phase synchronisation across syllable positions during auditory statistical learning). 20 participants, 20 recordings concatenated from RELAX-cleaned epoched EEGLAB .set files (397 trials per subject, 0.896 s each, 250 Hz, 66 channels) re-written as BrainVision float32 with preserved event markers. Hours measured from headers: 1.98 h.

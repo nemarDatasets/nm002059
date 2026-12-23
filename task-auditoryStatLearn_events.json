@@ -1,0 +1,27 @@
+{
+  "onset": {
+    "Description": "Event latency from the upstream EEGLAB file, in the concatenated epoch time base",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Not defined upstream"
+  },
+  "trial_type": {
+    "Description": "Upstream EEGLAB event type",
+    "Levels": {
+      "112": "word 1 onset",
+      "110": "word 2 onset",
+      "105": "word 3 onset",
+      "111": "word 4 onset"
+    }
+  },
+  "value": {
+    "Description": "Upstream event code or label. 112, 110, 105 and 111 mark the onsets of the four words (mapping in the upstream script Figure2.m). Other numeric codes and the EyeBlink labels are kept as stored; their meaning is not documented upstream."
+  },
+  "sample": {
+    "Description": "0-based sample index"
+  },
+  "epoch": {
+    "Description": "1-based index of the upstream 0.9 s epoch"
+  }
+}

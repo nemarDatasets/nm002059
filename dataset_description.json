@@ -4,20 +4,14 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Jarrad A. G. Lum",
-    "Jarrad Mulgrew",
-    "C. N. Moreau",
-    "Lucy A. Leow",
-    "Welber Marinovic",
-    "Aaron T. Hill",
-    "Marc F. Joanisse",
-    "Laura J. Batterink"
+    "Jarrad Lum"
   ],
   "Acknowledgements": "Data originally deposited on OSF at https://osf.io/vsqht/ by Jarrad Lum. Parent raw EEG at https://osf.io/xk87m/. Converted to BIDS BrainVision for NEMAR.",
-  "HowToAcknowledge": "Please cite Lum et al. (under review) Language, Cognition and Neuroscience, and the OSF deposit https://osf.io/vsqht/.",
+  "HowToAcknowledge": "Please cite the source deposit https://doi.org/10.17605/OSF.IO/VSQHT, Lum et al. (under review, Language, Cognition and Neuroscience) and the parent study https://doi.org/10.1162/jocn_a_02079.",
   "ReferencesAndLinks": [
     "https://osf.io/vsqht/",
-    "https://osf.io/xk87m/"
+    "https://osf.io/xk87m/",
+    "https://doi.org/10.1162/jocn_a_02079"
   ],
   "SourceDatasets": [
     {
@@ -28,10 +22,13 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "prb-s3_BIDS_converter",
-      "Version": "1.0",
-      "CodeURL": "https://github.com/nemarDatasets"
+      "Name": "NEMAR BIDS conversion",
+      "Description": "Upstream epoched EEGLAB .set files concatenated and written as BrainVision; events taken from the EEGLAB event structure."
+    },
+    {
+      "Name": "Upstream preprocessing",
+      "Description": "RELAX cleaning and epoching by the source authors (files P*_C3_2_RELAX.set)."
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.1.0"
 }
