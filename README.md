@@ -17,6 +17,9 @@ The epochs of each file are concatenated into one BrainVision recording, so **th
 ## Events
 `events.tsv` holds every event of the upstream EEGLAB files with its latency and epoch number. Codes 112, 110, 105 and 111 mark the onsets of words 1 to 4 (from the upstream `Figure2.m`). Other codes and the EyeBlink labels are not documented upstream and are kept as stored.
 
+## File layout
+One folder per participant (`sub-09` to `sub-75`, 20 folders), each with `eeg/` holding a BrainVision triplet (`.vhdr`, `.vmrk`, `.eeg`), `*_eeg.json` and `*_channels.tsv`. `participants.tsv` lists the 20 participants. `derivatives/neuralreport/` holds the NeuralReport QC files.
+
 ## What was left out
 Analysis code, figures, stimulus audio, connectivity matrices, CSV statistics and intermediate MATLAB files of the source project. Behavioural data are not included.
 
