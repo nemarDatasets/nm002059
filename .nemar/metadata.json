@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
-  "description": "A derivative EEG dataset of 20 participants who listened to a continuous stream of four trisyllabic nonsense words with fixed syllable order, as part of an auditory statistical learning study examining beta power and phase synchronisation across syllable positions. Data were cleaned with RELAX by the source authors, average-referenced, and cut into 0.9 s epochs (7717 epochs, about 1.93 h), then converted to BIDS BrainVision format. The epochs of each file are concatenated into one recording, so the signal is not continuous at epoch boundaries (every 225 samples). The participants are the static visual condition of a larger parent study (Batterink, Mulgrew and Gibbings, 2024; raw data at https://osf.io/xk87m/). The accompanying data paper (Lum et al., under review, Language, Cognition and Neuroscience) has no DOI yet, and the source OSF project (https://osf.io/vsqht/) has no registered DOI.",
-  "methods_description": "The parent study recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz. The source authors cleaned the data with RELAX, resampled to 250 Hz, average-referenced, and epoched at 0.9 s. Epochs were concatenated into one BrainVision recording per participant, with 64 scalp channels plus mastoids M1 and M2.",
+  "description": "A derivative EEG dataset of 20 participants listening to a continuous stream of four trisyllabic nonsense words, used to study beta power and phase synchronisation across syllable positions during auditory statistical learning. Data were deposited on OSF by Jarrad Lum and accompany Lum, Mulgrew, Moreau, Leow, Marinovic, Hill, Joanisse and Batterink (under review, Language, Cognition and Neuroscience). Data were cleaned with RELAX, average-referenced, and cut into 0.9 s epochs (7717 epochs in total, about 1.93 h). The recordings are converted to BIDS BrainVision format and come from the static visual condition of a larger parent study (Batterink, Mulgrew and Gibbings, 2024).",
+  "methods_description": "The parent study recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz. The source authors cleaned the data with RELAX, resampled to 250 Hz, average-referenced, and epoched into 0.9 s segments. Epochs were concatenated into one BrainVision recording per participant, so the signal is discontinuous at epoch boundaries. Each recording has 64 scalp EEG channels plus mastoids M1 and M2.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,5 +63,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "fbeab86ed5e4a4c1660fafe7bbaae49cbed5d63202c1d63f7d0d5d0140a04882"
+  "source_hash": "4a082742cd5219acf07a4118111bc10e235fe1d68c8b49c910c73c9357661cb2"
 }
