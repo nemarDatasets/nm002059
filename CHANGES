@@ -1,3 +1,5 @@
+1.1.2	2026-12-25
+	- README ethics section quotes the parent paper consent sentence verbatim; subject-number crosswalk sentence removed.
 1.1.1	2026-12-23
   - Removed a DOI that is not registered; trial_type values made non-numeric for BIDS validation; channel count stated.
 
