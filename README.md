@@ -3,7 +3,7 @@
 A derivative (cleaned and epoched) EEG dataset: 20 participants, 20 recordings, 7717 epochs of 0.9 s, 1.93 h.
 
 ## Source
-OSF project https://osf.io/vsqht/, CC-BY-4.0, by Jarrad Lum. It accompanies Lum, Mulgrew, Moreau, Leow, Marinovic, Hill, Joanisse and Batterink (under review), Language, Cognition and Neuroscience. Retrieved 2026-12-15. The project has no registered DOI. The parent study is Batterink, Mulgrew and Gibbings (2024), https://doi.org/10.1162/jocn_a_02079, with raw data at https://osf.io/xk87m/. These 20 participants are its static visual condition.
+OSF project https://osf.io/vsqht, CC-BY-4.0, by Jarrad Lum. It accompanies Lum, Mulgrew, Moreau, Leow, Marinovic, Hill, Joanisse and Batterink (under review), Language, Cognition and Neuroscience. Retrieved 2026-12-15. The project has no registered DOI. The parent study is Batterink, Mulgrew and Gibbings (2024), https://doi.org/10.1162/jocn_a_02079, with raw data at https://osf.io/xk87m/. These 20 participants are its static visual condition.
 
 ## Task
 Participants listened to a continuous stream of four trisyllabic nonsense words with a fixed syllable order within words.
@@ -24,7 +24,7 @@ One folder per participant (`sub-09` to `sub-75`, 20 folders), each with `eeg/` 
 Analysis code, figures, stimulus audio, connectivity matrices, CSV statistics and intermediate MATLAB files of the source project. Behavioural data are not included.
 
 ## Ethics
-The parent paper (Batterink, Mulgrew and Gibbings, 2024, accepted manuscript) states: "A total of 70 participants were recruited at Western University to participate in the study. The experiment was undertaken with the understanding and written consent of each participant." The paper gives no approving committee name, so no committee approval is recorded here.
+The parent paper (Batterink, Mulgrew and Gibbings, 2024, accepted manuscript) states: "A total of 70 participants were recruited at Western University to participate in the study. The experiment was undertaken with the understanding and written consent of each participant."
 
 ## License
 CC-BY-4.0 as stated by the source project, see `LICENSE`. The parent raw-data project (https://osf.io/xk87m/) lists no licence.
