@@ -1,3 +1,6 @@
+1.1.6	2026-12-27
+  - Replaced LICENSE with the official NEMAR publication CC-BY-4.0 license text.
+
 1.1.5	2026-12-27
   - Kept the parent study’s written consent statement in the README and removed it from EthicsApprovals.
   - Removed the publication notice above the official CC-BY-4.0 license text.
