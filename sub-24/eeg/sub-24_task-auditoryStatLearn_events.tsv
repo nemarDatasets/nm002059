@@ -17,7 +17,7 @@ onset	duration	trial_type	value	sample	epoch
 4.500	n/a	word_1_onset	112	1125	6
 4.800	n/a	code_7	7	1200	6
 5.100	n/a	code_2	2	1275	6
-5.400	n/a	word_3_onset	105	1350	6
+5.396	n/a	word_3_onset	105	1349	6
 5.400	n/a	word_3_onset	105	1350	7
 5.700	n/a	code_4	4	1425	7
 6.000	n/a	code_9	9	1500	7
@@ -28,7 +28,7 @@ onset	duration	trial_type	value	sample	epoch
 7.500	n/a	code_4	4	1875	9
 7.712	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	1928	9
 7.800	n/a	code_9	9	1950	9
-8.100	n/a	word_1_onset	112	2025	9
+8.096	n/a	word_1_onset	112	2024	9
 8.100	n/a	word_1_onset	112	2025	10
 8.112	n/a	EyeBlinkMax	EyeBlinkMax	2028	10
 8.400	n/a	code_7	7	2100	10
@@ -52,7 +52,7 @@ onset	duration	trial_type	value	sample	epoch
 13.500	n/a	word_2_onset	110	3375	16
 13.800	n/a	code_3	3	3450	16
 14.100	n/a	code_6	6	3525	16
-14.400	n/a	word_3_onset	105	3600	16
+14.396	n/a	word_3_onset	105	3599	16
 14.400	n/a	word_3_onset	105	3600	17
 14.700	n/a	code_4	4	3675	17
 15.000	n/a	code_9	9	3750	17
@@ -86,7 +86,7 @@ onset	duration	trial_type	value	sample	epoch
 22.500	n/a	word_1_onset	112	5625	26
 22.800	n/a	code_7	7	5700	26
 23.100	n/a	code_2	2	5775	26
-23.400	n/a	word_4_onset	111	5850	26
+23.396	n/a	word_4_onset	111	5849	26
 23.400	n/a	word_4_onset	111	5850	27
 23.700	n/a	code_1	1	5925	27
 24.000	n/a	code_8	8	6000	27
@@ -114,7 +114,7 @@ onset	duration	trial_type	value	sample	epoch
 30.600	n/a	word_4_onset	111	7650	35
 30.900	n/a	code_1	1	7725	35
 31.200	n/a	code_8	8	7800	35
-31.500	n/a	word_1_onset	112	7875	35
+31.496	n/a	word_1_onset	112	7874	35
 31.500	n/a	word_1_onset	112	7875	36
 31.800	n/a	code_7	7	7950	36
 32.100	n/a	code_2	2	8025	36
@@ -142,7 +142,7 @@ onset	duration	trial_type	value	sample	epoch
 38.700	n/a	word_3_onset	105	9675	44
 39.000	n/a	code_4	4	9750	44
 39.300	n/a	code_9	9	9825	44
-39.600	n/a	word_2_onset	110	9900	44
+39.596	n/a	word_2_onset	110	9899	44
 39.600	n/a	word_2_onset	110	9900	45
 39.900	n/a	code_3	3	9975	45
 40.200	n/a	code_6	6	10050	45
@@ -173,7 +173,7 @@ onset	duration	trial_type	value	sample	epoch
 47.700	n/a	word_1_onset	112	11925	54
 48.000	n/a	code_7	7	12000	54
 48.300	n/a	code_2	2	12075	54
-48.600	n/a	word_2_onset	110	12150	54
+48.596	n/a	word_2_onset	110	12149	54
 48.600	n/a	word_2_onset	110	12150	55
 48.900	n/a	code_3	3	12225	55
 49.200	n/a	code_6	6	12300	55
@@ -195,7 +195,7 @@ onset	duration	trial_type	value	sample	epoch
 54.000	n/a	word_1_onset	112	13500	61
 54.300	n/a	code_7	7	13575	61
 54.600	n/a	code_2	2	13650	61
-54.900	n/a	word_4_onset	111	13725	61
+54.896	n/a	word_4_onset	111	13724	61
 54.900	n/a	word_4_onset	111	13725	62
 55.200	n/a	code_1	1	13800	62
 55.500	n/a	code_8	8	13875	62
@@ -205,7 +205,7 @@ onset	duration	trial_type	value	sample	epoch
 56.700	n/a	word_2_onset	110	14175	64
 57.000	n/a	code_3	3	14250	64
 57.300	n/a	code_6	6	14325	64
-57.600	n/a	word_4_onset	111	14400	64
+57.596	n/a	word_4_onset	111	14399	64
 57.600	n/a	word_4_onset	111	14400	65
 57.900	n/a	code_1	1	14475	65
 58.200	n/a	code_8	8	14550	65
@@ -230,7 +230,7 @@ onset	duration	trial_type	value	sample	epoch
 63.492	n/a	EyeBlinkMax	EyeBlinkMax	15873	71
 63.600	n/a	code_2	2	15900	71
 63.892	n/a	EyeBlinkRightBase	EyeBlinkRightBase	15973	71
-63.900	n/a	word_3_onset	105	15975	71
+63.896	n/a	word_3_onset	105	15974	71
 63.900	n/a	word_3_onset	105	15975	72
 64.200	n/a	code_4	4	16050	72
 64.500	n/a	code_9	9	16125	72
@@ -243,7 +243,7 @@ onset	duration	trial_type	value	sample	epoch
 65.700	n/a	word_3_onset	105	16425	74
 66.000	n/a	code_4	4	16500	74
 66.300	n/a	code_9	9	16575	74
-66.600	n/a	word_1_onset	112	16650	74
+66.596	n/a	word_1_onset	112	16649	74
 66.600	n/a	word_1_onset	112	16650	75
 66.756	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	16689	75
 66.900	n/a	code_7	7	16725	75
@@ -268,14 +268,14 @@ onset	duration	trial_type	value	sample	epoch
 72.000	n/a	word_3_onset	105	18000	81
 72.300	n/a	code_4	4	18075	81
 72.600	n/a	code_9	9	18150	81
-72.900	n/a	word_2_onset	110	18225	81
+72.896	n/a	word_2_onset	110	18224	81
 72.900	n/a	word_2_onset	110	18225	82
 73.200	n/a	code_3	3	18300	82
 73.500	n/a	code_6	6	18375	82
 73.800	n/a	word_3_onset	105	18450	83
 74.100	n/a	code_4	4	18525	83
 74.400	n/a	code_9	9	18600	83
-74.700	n/a	word_2_onset	110	18675	83
+74.696	n/a	word_2_onset	110	18674	83
 74.700	n/a	word_2_onset	110	18675	84
 75.000	n/a	code_3	3	18750	84
 75.300	n/a	code_6	6	18825	84
@@ -333,7 +333,7 @@ onset	duration	trial_type	value	sample	epoch
 87.300	n/a	word_2_onset	110	21825	98
 87.600	n/a	code_3	3	21900	98
 87.900	n/a	code_6	6	21975	98
-88.200	n/a	word_3_onset	105	22050	98
+88.196	n/a	word_3_onset	105	22049	98
 88.200	n/a	word_3_onset	105	22050	99
 88.500	n/a	code_4	4	22125	99
 88.800	n/a	code_9	9	22200	99
@@ -358,7 +358,7 @@ onset	duration	trial_type	value	sample	epoch
 93.600	n/a	word_3_onset	105	23400	105
 93.900	n/a	code_4	4	23475	105
 94.196	n/a	code_9	9	23549	105
-94.500	n/a	word_1_onset	112	23625	105
+94.496	n/a	word_1_onset	112	23624	105
 94.500	n/a	word_1_onset	112	23625	106
 94.800	n/a	code_7	7	23700	106
 95.100	n/a	code_2	2	23775	106
@@ -367,7 +367,7 @@ onset	duration	trial_type	value	sample	epoch
 95.700	n/a	code_1	1	23925	107
 96.000	n/a	code_8	8	24000	107
 96.096	n/a	EyeBlinkMax	EyeBlinkMax	24024	107
-96.300	n/a	word_3_onset	105	24075	107
+96.296	n/a	word_3_onset	105	24074	107
 96.300	n/a	word_3_onset	105	24075	108
 96.496	n/a	EyeBlinkRightBase	EyeBlinkRightBase	24124	108
 96.600	n/a	code_4	4	24150	108
@@ -393,7 +393,7 @@ onset	duration	trial_type	value	sample	epoch
 101.700	n/a	word_3_onset	105	25425	114
 102.000	n/a	code_4	4	25500	114
 102.300	n/a	code_9	9	25575	114
-102.600	n/a	word_4_onset	111	25650	114
+102.596	n/a	word_4_onset	111	25649	114
 102.600	n/a	word_4_onset	111	25650	115
 102.900	n/a	code_1	1	25725	115
 103.200	n/a	code_8	8	25800	115
@@ -427,7 +427,7 @@ onset	duration	trial_type	value	sample	epoch
 110.700	n/a	word_4_onset	111	27675	124
 111.000	n/a	code_1	1	27750	124
 111.300	n/a	code_8	8	27825	124
-111.600	n/a	word_1_onset	112	27900	124
+111.596	n/a	word_1_onset	112	27899	124
 111.600	n/a	word_1_onset	112	27900	125
 111.900	n/a	code_7	7	27975	125
 112.200	n/a	code_2	2	28050	125
@@ -437,7 +437,7 @@ onset	duration	trial_type	value	sample	epoch
 113.400	n/a	word_1_onset	112	28350	127
 113.700	n/a	code_7	7	28425	127
 114.000	n/a	code_2	2	28500	127
-114.300	n/a	word_2_onset	110	28575	127
+114.296	n/a	word_2_onset	110	28574	127
 114.300	n/a	word_2_onset	110	28575	128
 114.600	n/a	code_3	3	28650	128
 114.604	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	28651	128
@@ -462,7 +462,7 @@ onset	duration	trial_type	value	sample	epoch
 119.100	n/a	code_1	1	29775	133
 119.400	n/a	code_8	8	29850	133
 119.492	n/a	EyeBlinkRightBase	EyeBlinkRightBase	29873	133
-119.700	n/a	word_3_onset	105	29925	133
+119.696	n/a	word_3_onset	105	29924	133
 119.700	n/a	word_3_onset	105	29925	134
 120.000	n/a	code_4	4	30000	134
 120.300	n/a	code_9	9	30075	134
@@ -472,7 +472,7 @@ onset	duration	trial_type	value	sample	epoch
 121.500	n/a	word_3_onset	105	30375	136
 121.800	n/a	code_4	4	30450	136
 122.100	n/a	code_9	9	30525	136
-122.400	n/a	word_2_onset	110	30600	136
+122.396	n/a	word_2_onset	110	30599	136
 122.400	n/a	word_2_onset	110	30600	137
 122.700	n/a	code_3	3	30675	137
 123.000	n/a	code_6	6	30750	137
@@ -494,7 +494,7 @@ onset	duration	trial_type	value	sample	epoch
 127.800	n/a	word_3_onset	105	31950	143
 128.100	n/a	code_4	4	32025	143
 128.400	n/a	code_9	9	32100	143
-128.700	n/a	word_4_onset	111	32175	143
+128.696	n/a	word_4_onset	111	32174	143
 128.700	n/a	word_4_onset	111	32175	144
 129.000	n/a	code_1	1	32250	144
 129.300	n/a	code_8	8	32325	144
@@ -504,7 +504,7 @@ onset	duration	trial_type	value	sample	epoch
 130.500	n/a	word_4_onset	111	32625	146
 130.800	n/a	code_1	1	32700	146
 131.100	n/a	code_8	8	32775	146
-131.400	n/a	word_1_onset	112	32850	146
+131.396	n/a	word_1_onset	112	32849	146
 131.400	n/a	word_1_onset	112	32850	147
 131.700	n/a	code_7	7	32925	147
 132.000	n/a	code_2	2	33000	147
@@ -526,7 +526,7 @@ onset	duration	trial_type	value	sample	epoch
 136.800	n/a	word_3_onset	105	34200	153
 137.100	n/a	code_4	4	34275	153
 137.400	n/a	code_9	9	34350	153
-137.700	n/a	word_2_onset	110	34425	153
+137.696	n/a	word_2_onset	110	34424	153
 137.700	n/a	word_2_onset	110	34425	154
 138.000	n/a	code_3	3	34500	154
 138.300	n/a	code_6	6	34575	154
@@ -550,7 +550,7 @@ onset	duration	trial_type	value	sample	epoch
 142.800	n/a	code_6	6	35700	159
 143.100	n/a	word_4_onset	111	35775	160
 143.400	n/a	code_1	1	35850	160
-143.620	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	35905	160
+143.624	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	35906	160
 143.700	n/a	code_8	8	35925	160
 144.000	n/a	word_3_onset	105	36000	161
 144.024	n/a	EyeBlinkMax	EyeBlinkMax	36006	161
@@ -563,14 +563,14 @@ onset	duration	trial_type	value	sample	epoch
 145.800	n/a	word_3_onset	105	36450	163
 146.100	n/a	code_4	4	36525	163
 146.400	n/a	code_9	9	36600	163
-146.700	n/a	word_1_onset	112	36675	163
+146.696	n/a	word_1_onset	112	36674	163
 146.700	n/a	word_1_onset	112	36675	164
 147.000	n/a	code_7	7	36750	164
 147.300	n/a	code_2	2	36825	164
 147.600	n/a	word_2_onset	110	36900	165
 147.900	n/a	code_3	3	36975	165
 148.200	n/a	code_6	6	37050	165
-148.500	n/a	word_1_onset	112	37125	165
+148.496	n/a	word_1_onset	112	37124	165
 148.500	n/a	word_1_onset	112	37125	166
 148.800	n/a	code_7	7	37200	166
 149.100	n/a	code_2	2	37275	166
@@ -596,7 +596,7 @@ onset	duration	trial_type	value	sample	epoch
 154.200	n/a	code_1	1	38550	172
 154.500	n/a	code_8	8	38625	172
 154.596	n/a	StartHorizontalEyeMovement	StartHorizontalEyeMovement	38649	172
-154.800	n/a	word_3_onset	105	38700	172
+154.796	n/a	word_3_onset	105	38699	172
 154.800	n/a	word_3_onset	105	38700	173
 155.032	n/a	EndHorizontalEyeMovement	EndHorizontalEyeMovement	38758	173
 155.100	n/a	code_4	4	38775	173
@@ -607,7 +607,7 @@ onset	duration	trial_type	value	sample	epoch
 156.600	n/a	word_1_onset	112	39150	175
 156.900	n/a	code_7	7	39225	175
 157.200	n/a	code_2	2	39300	175
-157.500	n/a	word_4_onset	111	39375	175
+157.496	n/a	word_4_onset	111	39374	175
 157.500	n/a	word_4_onset	111	39375	176
 157.800	n/a	code_1	1	39450	176
 158.100	n/a	code_8	8	39525	176
@@ -626,7 +626,7 @@ onset	duration	trial_type	value	sample	epoch
 162.000	n/a	word_4_onset	111	40500	181
 162.300	n/a	code_1	1	40575	181
 162.600	n/a	code_8	8	40650	181
-162.900	n/a	word_1_onset	112	40725	181
+162.896	n/a	word_1_onset	112	40724	181
 162.900	n/a	word_1_onset	112	40725	182
 163.200	n/a	code_7	7	40800	182
 163.500	n/a	code_2	2	40875	182
@@ -663,7 +663,7 @@ onset	duration	trial_type	value	sample	epoch
 171.040	n/a	EyeBlinkRightBase	EyeBlinkRightBase	42760	191
 171.300	n/a	code_4	4	42825	191
 171.600	n/a	code_9	9	42900	191
-171.900	n/a	word_4_onset	111	42975	191
+171.896	n/a	word_4_onset	111	42974	191
 171.900	n/a	word_4_onset	111	42975	192
 172.200	n/a	code_1	1	43050	192
 172.500	n/a	code_8	8	43125	192
@@ -700,7 +700,7 @@ onset	duration	trial_type	value	sample	epoch
 180.900	n/a	word_4_onset	111	45225	202
 181.200	n/a	code_1	1	45300	202
 181.496	n/a	code_8	8	45374	202
-181.800	n/a	word_1_onset	112	45450	202
+181.796	n/a	word_1_onset	112	45449	202
 181.800	n/a	word_1_onset	112	45450	203
 182.100	n/a	code_7	7	45525	203
 182.400	n/a	code_2	2	45600	203
@@ -728,7 +728,7 @@ onset	duration	trial_type	value	sample	epoch
 188.400	n/a	code_7	7	47100	210
 188.700	n/a	code_2	2	47175	210
 188.768	n/a	EyeBlinkRightBase	EyeBlinkRightBase	47192	210
-189.000	n/a	word_4_onset	111	47250	210
+188.996	n/a	word_4_onset	111	47249	210
 189.000	n/a	word_4_onset	111	47250	211
 189.300	n/a	code_1	1	47325	211
 189.600	n/a	code_8	8	47400	211
@@ -768,7 +768,7 @@ onset	duration	trial_type	value	sample	epoch
 198.000	n/a	word_1_onset	112	49500	221
 198.300	n/a	code_7	7	49575	221
 198.600	n/a	code_2	2	49650	221
-198.900	n/a	word_3_onset	105	49725	221
+198.896	n/a	word_3_onset	105	49724	221
 198.900	n/a	word_3_onset	105	49725	222
 199.200	n/a	code_4	4	49800	222
 199.500	n/a	code_9	9	49875	222
@@ -793,7 +793,7 @@ onset	duration	trial_type	value	sample	epoch
 203.516	n/a	EyeBlinkRightBase	EyeBlinkRightBase	50879	227
 203.700	n/a	code_4	4	50925	227
 204.000	n/a	code_9	9	51000	227
-204.300	n/a	word_1_onset	112	51075	227
+204.296	n/a	word_1_onset	112	51074	227
 204.300	n/a	word_1_onset	112	51075	228
 204.600	n/a	code_7	7	51150	228
 204.900	n/a	code_2	2	51225	228
@@ -806,7 +806,7 @@ onset	duration	trial_type	value	sample	epoch
 206.100	n/a	word_4_onset	111	51525	230
 206.400	n/a	code_1	1	51600	230
 206.700	n/a	code_8	8	51675	230
-207.000	n/a	word_1_onset	112	51750	230
+206.996	n/a	word_1_onset	112	51749	230
 207.000	n/a	word_1_onset	112	51750	231
 207.300	n/a	code_7	7	51825	231
 207.468	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	51867	231
@@ -840,7 +840,7 @@ onset	duration	trial_type	value	sample	epoch
 214.200	n/a	word_2_onset	110	53550	239
 214.500	n/a	code_3	3	53625	239
 214.800	n/a	code_6	6	53700	239
-215.100	n/a	word_1_onset	112	53775	239
+215.096	n/a	word_1_onset	112	53774	239
 215.100	n/a	word_1_onset	112	53775	240
 215.400	n/a	code_7	7	53850	240
 215.700	n/a	code_2	2	53925	240
@@ -871,7 +871,7 @@ onset	duration	trial_type	value	sample	epoch
 223.200	n/a	word_1_onset	112	55800	249
 223.500	n/a	code_7	7	55875	249
 223.800	n/a	code_2	2	55950	249
-224.100	n/a	word_2_onset	110	56025	249
+224.096	n/a	word_2_onset	110	56024	249
 224.100	n/a	word_2_onset	110	56025	250
 224.400	n/a	code_3	3	56100	250
 224.700	n/a	code_6	6	56175	250
@@ -893,14 +893,14 @@ onset	duration	trial_type	value	sample	epoch
 229.500	n/a	word_1_onset	112	57375	256
 229.800	n/a	code_7	7	57450	256
 230.100	n/a	code_2	2	57525	256
-230.400	n/a	word_3_onset	105	57600	256
+230.396	n/a	word_3_onset	105	57599	256
 230.400	n/a	word_3_onset	105	57600	257
 230.700	n/a	code_4	4	57675	257
 231.000	n/a	code_9	9	57750	257
 231.300	n/a	word_2_onset	110	57825	258
 231.600	n/a	code_3	3	57900	258
 231.900	n/a	code_6	6	57975	258
-232.200	n/a	word_3_onset	105	58050	258
+232.196	n/a	word_3_onset	105	58049	258
 232.200	n/a	word_3_onset	105	58050	259
 232.500	n/a	code_4	4	58125	259
 232.800	n/a	code_9	9	58200	259
@@ -928,7 +928,7 @@ onset	duration	trial_type	value	sample	epoch
 238.500	n/a	word_2_onset	110	59625	266
 238.800	n/a	code_3	3	59700	266
 239.100	n/a	code_6	6	59775	266
-239.400	n/a	word_3_onset	105	59850	266
+239.396	n/a	word_3_onset	105	59849	266
 239.400	n/a	word_3_onset	105	59850	267
 239.700	n/a	code_4	4	59925	267
 240.000	n/a	code_9	9	60000	267
@@ -938,7 +938,7 @@ onset	duration	trial_type	value	sample	epoch
 241.200	n/a	word_2_onset	110	60300	269
 241.500	n/a	code_3	3	60375	269
 241.800	n/a	code_6	6	60450	269
-242.100	n/a	word_1_onset	112	60525	269
+242.096	n/a	word_1_onset	112	60524	269
 242.100	n/a	word_1_onset	112	60525	270
 242.400	n/a	code_7	7	60600	270
 242.700	n/a	code_2	2	60675	270
@@ -957,7 +957,7 @@ onset	duration	trial_type	value	sample	epoch
 246.600	n/a	word_2_onset	110	61650	275
 246.900	n/a	code_3	3	61725	275
 247.200	n/a	code_6	6	61800	275
-247.500	n/a	word_1_onset	112	61875	275
+247.496	n/a	word_1_onset	112	61874	275
 247.500	n/a	word_1_onset	112	61875	276
 247.800	n/a	code_7	7	61950	276
 248.100	n/a	code_2	2	62025	276
@@ -967,7 +967,7 @@ onset	duration	trial_type	value	sample	epoch
 249.300	n/a	word_2_onset	110	62325	278
 249.600	n/a	code_3	3	62400	278
 249.900	n/a	code_6	6	62475	278
-250.200	n/a	word_3_onset	105	62550	278
+250.196	n/a	word_3_onset	105	62549	278
 250.200	n/a	word_3_onset	105	62550	279
 250.500	n/a	code_4	4	62625	279
 250.800	n/a	code_9	9	62700	279
@@ -992,7 +992,7 @@ onset	duration	trial_type	value	sample	epoch
 255.600	n/a	word_2_onset	110	63900	285
 255.900	n/a	code_3	3	63975	285
 256.200	n/a	code_6	6	64050	285
-256.500	n/a	word_1_onset	112	64125	285
+256.496	n/a	word_1_onset	112	64124	285
 256.500	n/a	word_1_onset	112	64125	286
 256.800	n/a	code_7	7	64200	286
 257.100	n/a	code_2	2	64275	286
@@ -1002,7 +1002,7 @@ onset	duration	trial_type	value	sample	epoch
 258.300	n/a	word_1_onset	112	64575	288
 258.600	n/a	code_7	7	64650	288
 258.900	n/a	code_2	2	64725	288
-259.200	n/a	word_4_onset	111	64800	288
+259.196	n/a	word_4_onset	111	64799	288
 259.200	n/a	word_4_onset	111	64800	289
 259.500	n/a	code_1	1	64875	289
 259.800	n/a	code_8	8	64950	289
@@ -1024,14 +1024,14 @@ onset	duration	trial_type	value	sample	epoch
 264.600	n/a	word_2_onset	110	66150	295
 264.900	n/a	code_3	3	66225	295
 265.200	n/a	code_6	6	66300	295
-265.500	n/a	word_1_onset	112	66375	295
+265.496	n/a	word_1_onset	112	66374	295
 265.500	n/a	word_1_onset	112	66375	296
 265.800	n/a	code_7	7	66450	296
 266.100	n/a	code_2	2	66525	296
 266.400	n/a	word_3_onset	105	66600	297
 266.700	n/a	code_4	4	66675	297
 267.000	n/a	code_9	9	66750	297
-267.300	n/a	word_1_onset	112	66825	297
+267.296	n/a	word_1_onset	112	66824	297
 267.300	n/a	word_1_onset	112	66825	298
 267.344	n/a	StartHorizontalEyeMovement	StartHorizontalEyeMovement	66836	298
 267.600	n/a	code_7	7	66900	298
@@ -1058,7 +1058,7 @@ onset	duration	trial_type	value	sample	epoch
 272.700	n/a	word_1_onset	112	68175	304
 273.000	n/a	code_7	7	68250	304
 273.300	n/a	code_2	2	68325	304
-273.600	n/a	word_3_onset	105	68400	304
+273.596	n/a	word_3_onset	105	68399	304
 273.600	n/a	word_3_onset	105	68400	305
 273.900	n/a	code_4	4	68475	305
 274.200	n/a	code_9	9	68550	305
@@ -1073,7 +1073,7 @@ onset	duration	trial_type	value	sample	epoch
 275.724	n/a	EyeBlinkLeftBase	EyeBlinkLeftBase	68931	307
 276.000	n/a	code_8	8	69000	307
 276.124	n/a	EyeBlinkMax	EyeBlinkMax	69031	307
-276.300	n/a	word_3_onset	105	69075	307
+276.296	n/a	word_3_onset	105	69074	307
 276.300	n/a	word_3_onset	105	69075	308
 276.524	n/a	EyeBlinkRightBase	EyeBlinkRightBase	69131	308
 276.600	n/a	code_4	4	69150	308
@@ -1099,7 +1099,7 @@ onset	duration	trial_type	value	sample	epoch
 281.700	n/a	word_4_onset	111	70425	314
 282.000	n/a	code_1	1	70500	314
 282.300	n/a	code_8	8	70575	314
-282.600	n/a	word_1_onset	112	70650	314
+282.596	n/a	word_1_onset	112	70649	314
 282.600	n/a	word_1_onset	112	70650	315
 282.900	n/a	code_7	7	70725	315
 283.200	n/a	code_2	2	70800	315
@@ -1109,7 +1109,7 @@ onset	duration	trial_type	value	sample	epoch
 284.400	n/a	word_1_onset	112	71100	317
 284.700	n/a	code_7	7	71175	317
 285.000	n/a	code_2	2	71250	317
-285.300	n/a	word_2_onset	110	71325	317
+285.296	n/a	word_2_onset	110	71324	317
 285.300	n/a	word_2_onset	110	71325	318
 285.600	n/a	code_3	3	71400	318
 285.900	n/a	code_6	6	71475	318
@@ -1119,7 +1119,7 @@ onset	duration	trial_type	value	sample	epoch
 287.100	n/a	word_4_onset	111	71775	320
 287.400	n/a	code_1	1	71850	320
 287.700	n/a	code_8	8	71925	320
-288.000	n/a	word_2_onset	110	72000	320
+287.996	n/a	word_2_onset	110	71999	320
 288.000	n/a	word_2_onset	110	72000	321
 288.300	n/a	code_3	3	72075	321
 288.600	n/a	code_6	6	72150	321
@@ -1144,7 +1144,7 @@ onset	duration	trial_type	value	sample	epoch
 293.400	n/a	word_1_onset	112	73350	327
 293.700	n/a	code_7	7	73425	327
 294.000	n/a	code_2	2	73500	327
-294.300	n/a	word_3_onset	105	73575	327
+294.296	n/a	word_3_onset	105	73574	327
 294.300	n/a	word_3_onset	105	73575	328
 294.600	n/a	code_4	4	73650	328
 294.900	n/a	code_9	9	73725	328
@@ -1154,7 +1154,7 @@ onset	duration	trial_type	value	sample	epoch
 296.100	n/a	word_3_onset	105	74025	330
 296.400	n/a	code_4	4	74100	330
 296.700	n/a	code_9	9	74175	330
-297.000	n/a	word_4_onset	111	74250	330
+296.996	n/a	word_4_onset	111	74249	330
 297.000	n/a	word_4_onset	111	74250	331
 297.300	n/a	code_1	1	74325	331
 297.600	n/a	code_8	8	74400	331
@@ -1188,14 +1188,14 @@ onset	duration	trial_type	value	sample	epoch
 303.788	n/a	EyeBlinkMax	EyeBlinkMax	75947	338
 303.896	n/a	code_9	9	75974	338
 304.188	n/a	EyeBlinkRightBase	EyeBlinkRightBase	76047	338
-304.200	n/a	word_2_onset	110	76050	338
+304.196	n/a	word_2_onset	110	76049	338
 304.200	n/a	word_2_onset	110	76050	339
 304.500	n/a	code_3	3	76125	339
 304.800	n/a	code_6	6	76200	339
 305.100	n/a	word_4_onset	111	76275	340
 305.400	n/a	code_1	1	76350	340
 305.700	n/a	code_8	8	76425	340
-306.000	n/a	word_2_onset	110	76500	340
+305.996	n/a	word_2_onset	110	76499	340
 306.000	n/a	word_2_onset	110	76500	341
 306.300	n/a	code_3	3	76575	341
 306.600	n/a	code_6	6	76650	341
@@ -1214,7 +1214,7 @@ onset	duration	trial_type	value	sample	epoch
 310.500	n/a	word_4_onset	111	77625	346
 310.800	n/a	code_1	1	77700	346
 311.100	n/a	code_8	8	77775	346
-311.400	n/a	word_1_onset	112	77850	346
+311.396	n/a	word_1_onset	112	77849	346
 311.400	n/a	word_1_onset	112	77850	347
 311.700	n/a	code_7	7	77925	347
 312.000	n/a	code_2	2	78000	347
@@ -1248,7 +1248,7 @@ onset	duration	trial_type	value	sample	epoch
 319.500	n/a	word_3_onset	105	79875	356
 319.800	n/a	code_4	4	79950	356
 320.100	n/a	code_9	9	80025	356
-320.400	n/a	word_4_onset	111	80100	356
+320.396	n/a	word_4_onset	111	80099	356
 320.400	n/a	word_4_onset	111	80100	357
 320.700	n/a	code_1	1	80175	357
 321.000	n/a	code_8	8	80250	357
@@ -1258,7 +1258,7 @@ onset	duration	trial_type	value	sample	epoch
 322.200	n/a	word_3_onset	105	80550	359
 322.500	n/a	code_4	4	80625	359
 322.800	n/a	code_9	9	80700	359
-323.100	n/a	word_1_onset	112	80775	359
+323.096	n/a	word_1_onset	112	80774	359
 323.100	n/a	word_1_onset	112	80775	360
 323.400	n/a	code_7	7	80850	360
 323.700	n/a	code_2	2	80925	360
@@ -1283,7 +1283,7 @@ onset	duration	trial_type	value	sample	epoch
 329.400	n/a	word_1_onset	112	82350	367
 329.700	n/a	code_7	7	82425	367
 329.996	n/a	code_2	2	82499	367
-330.300	n/a	word_3_onset	105	82575	367
+330.296	n/a	word_3_onset	105	82574	367
 330.300	n/a	word_3_onset	105	82575	368
 330.600	n/a	code_4	4	82650	368
 330.900	n/a	code_9	9	82725	368
@@ -1311,7 +1311,7 @@ onset	duration	trial_type	value	sample	epoch
 336.600	n/a	word_1_onset	112	84150	375
 336.900	n/a	code_7	7	84225	375
 337.200	n/a	code_2	2	84300	375
-337.500	n/a	word_4_onset	111	84375	375
+337.496	n/a	word_4_onset	111	84374	375
 337.500	n/a	word_4_onset	111	84375	376
 337.800	n/a	code_1	1	84450	376
 338.100	n/a	code_8	8	84525	376

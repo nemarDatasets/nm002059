@@ -6,12 +6,12 @@
   "Authors": [
     "Jarrad Lum"
   ],
-  "Acknowledgements": "Data originally deposited on OSF at https://osf.io/vsqht by Jarrad Lum. Parent raw EEG at https://osf.io/xk87m/. Converted to BIDS BrainVision for NEMAR.",
-  "HowToAcknowledge": "Please cite the source deposit https://osf.io/vsqht, Lum et al. (under review, Language, Cognition and Neuroscience) and the parent study https://doi.org/10.1162/jocn_a_02079.",
+  "Acknowledgements": "Jarrad Lum deposited the cleaned EEG on OSF. The parent study was conducted by Batterink, Mulgrew and Gibbings (2024).",
+  "HowToAcknowledge": "Please cite the OSF deposit https://osf.io/vsqht, Lum et al. (2026) https://doi.org/10.1080/23273798.2026.2776200 and the parent study https://doi.org/10.1162/jocn_a_02079. The parent raw data deposit is listed in ReferencesAndLinks.",
   "ReferencesAndLinks": [
-    "https://osf.io/vsqht",
-    "https://osf.io/xk87m/",
-    "https://doi.org/10.1162/jocn_a_02079"
+    "https://doi.org/10.1080/23273798.2026.2776200",
+    "https://doi.org/10.1162/jocn_a_02079",
+    "https://osf.io/xk87m/"
   ],
   "SourceDatasets": [
     {
@@ -29,5 +29,8 @@
       "Description": "RELAX cleaning and epoching by the source authors (files P*_C3_2_RELAX.set)."
     }
   ],
-  "Version": "1.1.3"
+  "Version": "1.1.4",
+  "EthicsApprovals": [
+    "The experiment was undertaken with the understanding and written consent of each participant."
+  ]
 }

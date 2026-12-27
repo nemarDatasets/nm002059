@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
-  "description": "A derivative EEG dataset of 20 participants listening to a continuous stream of four trisyllabic nonsense words during auditory statistical learning. It contains RELAX-cleaned, average-referenced 0.9 s epochs (7717 epochs, about 1.93 h) from a 64-channel BioSemi recording plus mastoids, converted to BIDS BrainVision format. The data were deposited on OSF by Jarrad Lum (https://osf.io/vsqht) and accompany a study of beta power and phase synchronisation across syllable positions (Lum, Mulgrew, Moreau, Leow, Marinovic, Hill, Joanisse and Batterink; under review, Language, Cognition and Neuroscience). They come from the static visual condition of the parent neural entrainment study by Batterink, Mulgrew and Gibbings (2024), whose raw data were recorded by those authors (https://osf.io/xk87m/).",
+  "description": "A derivative EEG dataset of 20 participants listening to a continuous stream of four trisyllabic nonsense words during auditory statistical learning. It contains RELAX-cleaned, average-referenced 0.9 s epochs (7717 epochs, about 1.93 h) from a 64-channel BioSemi recording plus mastoids, converted to BIDS BrainVision format. The data were deposited on OSF by Jarrad Lum (https://osf.io/vsqht). Lum et al. (2026) reanalysed the static visual condition of Batterink, Mulgrew and Gibbings (2024).",
   "methods_description": "The parent study recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz. Source authors cleaned the data with RELAX, downsampled to 250 Hz, average-referenced and cut into 0.9 s epochs. Epochs were concatenated into one BrainVision recording per participant, so the signal is discontinuous at epoch boundaries.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
@@ -42,6 +42,11 @@
     },
     {
       "identifier": "10.1162/jocn_a_02079",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1080/23273798.2026.2776200",
       "identifier_type": "DOI",
       "relation_type": "References"
     }

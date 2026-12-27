@@ -4,8 +4,8 @@
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 250.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 349.196,
-  "RecordingType": "discontinuous",
+  "RecordingDuration": 349.2,
+  "RecordingType": "epoched",
   "EEGReference": "average (as stored in the upstream .set files)",
   "EEGGround": "n/a",
   "EEGPlacementScheme": "based on the extended 10/20 system",
@@ -16,5 +16,6 @@
   "MiscChannelCount": 2,
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "ActiveTwo",
-  "TaskDescription": "Listening to a continuous stream of four trisyllabic nonsense words (static visual condition of the parent study)."
+  "TaskDescription": "Listening to a continuous stream of four trisyllabic nonsense words (static visual condition of the parent study).",
+  "EpochLength": 0.9
 }

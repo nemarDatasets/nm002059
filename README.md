@@ -1,33 +1,37 @@
 # Beta power and phase synchronisation across syllable positions during auditory statistical learning
 
-A derivative (cleaned and epoched) EEG dataset: 20 participants, 20 recordings, 7717 epochs of 0.9 s, 1.93 h.
+This derivative contains cleaned, epoched EEG from 20 adults in the static visual condition of an auditory statistical learning experiment. The 20 BrainVision recordings contain 7,717 epochs and total 1.92925 hours.
 
 ## Source
-OSF project https://osf.io/vsqht, CC-BY-4.0, by Jarrad Lum. It accompanies Lum, Mulgrew, Moreau, Leow, Marinovic, Hill, Joanisse and Batterink (under review), Language, Cognition and Neuroscience. Retrieved 2026-12-15. The project has no registered DOI. The parent study is Batterink, Mulgrew and Gibbings (2024), https://doi.org/10.1162/jocn_a_02079, with raw data at https://osf.io/xk87m/. These 20 participants are its static visual condition.
 
-## Task
-Participants listened to a continuous stream of four trisyllabic nonsense words with a fixed syllable order within words.
+Jarrad Lum deposited the cleaned EEG at https://osf.io/vsqht under CC-BY-4.0. The conversion covers all 20 distinct `P*_C3_2_RELAX.set` files in the Figure 2 folder. Each is OSF file version 1. The Figure 3 folder repeats the same 20 files with identical SHA-256 hashes. Each recording appears once here. OSF lists no registered project DOI.
 
-## Processing state
-The parent study recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz. The files converted here (`P*_C3_2_RELAX.set`) were cleaned with RELAX by the source authors, are sampled at 250 Hz, average-referenced and cut into 0.9 s epochs.
+The analysis appears in [Lum et al. (2026), Language, Cognition and Neuroscience](https://doi.org/10.1080/23273798.2026.2776200). The [OSF project wiki](https://osf.io/vsqht/wiki/home/) identifies the cohort as the static control group from [Batterink, Mulgrew and Gibbings (2024)](https://doi.org/10.1162/jocn_a_02079). The parent raw EEG deposit is listed in `ReferencesAndLinks` for context. Its recordings and the other experimental conditions were excluded. The conversion also excludes scripts, stimuli, figures, behavioural tables, connectivity matrices and intermediate analysis files.
 
-## Conversion
-The epochs of each file are concatenated into one BrainVision recording, so **the signal is not continuous at epoch boundaries** (every 225 samples). No filtering, resampling or re-referencing was applied here. Each recording has 66 channels: 64 scalp EEG plus mastoids M1 and M2 (typed MISC).
+## Task and processing
+
+`task-auditoryStatLearn` denotes exposure to a continuous stream of four trisyllabic words. Syllable order was fixed within each word and transitions between words varied.
+
+The parent study used a BioSemi ActiveTwo system at 512 Hz with a common mode sensor during acquisition. The deposited RELAX-cleaned files are average-referenced at 250 Hz. Each contains 64 scalp EEG channels and two mastoid channels (M1 and M2, classified as MISC).
+
+Each epoch spans 225 samples (0.9 s), with its last sample at 0.896 s. The conversion concatenated epochs without further filtering, resampling or re-referencing. **Treat every 225-sample boundary as a discontinuity.**
 
 ## Events
-`events.tsv` holds every event of the upstream EEGLAB files with its latency and epoch number. Codes 112, 110, 105 and 111 mark the onsets of words 1 to 4 (from the upstream `Figure2.m`). Other codes and the EyeBlink labels are not documented upstream and are kept as stored.
+
+The event tables and BrainVision markers retain all 29,581 source events. Each fractional EEGLAB latency is assigned to the nearest sample within its original epoch. This keeps events near the edges inside that epoch. The `epoch` column starts at 1 and `sample` starts at 0. A word marker near an epoch edge can also appear in the adjacent epoch. Use the marker at the start of each epoch to identify the aligned word.
+
+The source script `Figure2.m` maps 112, 110, 105 and 111 to words 1, 2, 3 and 4 respectively. Other numeric codes retain their values and eye event labels retain their original wording.
 
 ## File layout
-One folder per participant (`sub-09` to `sub-75`, 20 folders), each with `eeg/` holding a BrainVision triplet (`.vhdr`, `.vmrk`, `.eeg`), `*_eeg.json` and `*_channels.tsv`. `participants.tsv` lists the 20 participants. `derivatives/neuralreport/` holds the NeuralReport QC files.
 
-## What was left out
-Analysis code, figures, stimulus audio, connectivity matrices, CSV statistics and intermediate MATLAB files of the source project. Behavioural data are not included.
+Each participant has one `eeg/` directory containing the BrainVision triplet, EEG sidecar, channel table and event table. The root contains the participant table and data dictionaries. Automated quality summaries are in `derivatives/neuralreport/`.
 
 ## Ethics
-The parent paper (Batterink, Mulgrew and Gibbings, 2024, accepted manuscript) states: "A total of 70 participants were recruited at Western University to participate in the study. The experiment was undertaken with the understanding and written consent of each participant."
+
+Batterink, Mulgrew and Gibbings (2024), [accepted manuscript](https://hdl.handle.net/20.500.14721/15177), Participants section, report written consent for the parent experiment.
+
+> The experiment was undertaken with the understanding and written consent of each participant.
 
 ## License
-CC-BY-4.0 as stated by the source project, see `LICENSE`. The parent raw-data project (https://osf.io/xk87m/) lists no licence.
 
-## Derivatives
-`derivatives/neuralreport/` holds automated NeuralReport signal-quality summaries.
+CC-BY-4.0 applies to the cleaned EEG from Jarrad Lum’s OSF project. See `LICENSE`. The separate parent raw-data project lists no license.

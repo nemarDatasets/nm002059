@@ -1,19 +1,19 @@
 {
   "onset": {
-    "Description": "Event latency from the upstream EEGLAB file, in the concatenated epoch time base",
+    "Description": "Time of the nearest sample within the source epoch, measured from the start of the concatenated recording.",
     "Units": "s"
   },
   "duration": {
     "Description": "Not defined upstream"
   },
   "trial_type": {
-    "Description": "word_N_onset for codes 112, 110, 105, 111; code_<n> for other numeric codes, whose meaning is not documented upstream; other labels as stored"
+    "Description": "word_1_onset through word_4_onset correspond to codes 112, 110, 105 and 111 respectively. Other numeric codes use a code_ prefix. Eye event labels follow EEGLAB."
   },
   "value": {
-    "Description": "Upstream event code or label. 112, 110, 105 and 111 mark the onsets of the four words (mapping in the upstream script Figure2.m). Other numeric codes and the EyeBlink labels are kept as stored; their meaning is not documented upstream."
+    "Description": "Original EEGLAB event code or label. Figure2.m defines the four word codes."
   },
   "sample": {
-    "Description": "0-based sample index"
+    "Description": "Zero-based sample in the concatenated EEG. Fractional EEGLAB latencies are rounded to the nearest sample within their original epoch."
   },
   "epoch": {
     "Description": "1-based index of the upstream 0.9 s epoch"
