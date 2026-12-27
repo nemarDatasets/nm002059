@@ -12,7 +12,7 @@ The analysis appears in [Lum et al. (2026), Language, Cognition and Neuroscience
 
 `task-auditoryStatLearn` denotes exposure to a continuous stream of four trisyllabic words. Syllable order was fixed within each word and transitions between words varied.
 
-The parent study used a BioSemi ActiveTwo system at 512 Hz with a common mode sensor during acquisition. The deposited RELAX-cleaned files are average-referenced at 250 Hz. Each contains 64 scalp EEG channels and two mastoid channels (M1 and M2, classified as MISC).
+The parent study used a BioSemi ActiveTwo system at 512 Hz with a common mode sensor during acquisition. The deposited RELAX-cleaned files are average-referenced at 250 Hz. Each recording has 66 channels, comprising 64 scalp EEG channels and two mastoid channels (M1 and M2, classified as MISC).
 
 Each epoch spans 225 samples (0.9 s), with its last sample at 0.896 s. The conversion concatenated epochs without further filtering, resampling or re-referencing. **Treat every 225-sample boundary as a discontinuity.**
 
