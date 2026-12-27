@@ -5,7 +5,7 @@
   "SamplingFrequency": 250.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 356.4,
-  "RecordingType": "epoched",
+  "RecordingType": "discontinuous",
   "EEGReference": "average (as stored in the upstream .set files)",
   "EEGGround": "n/a",
   "EEGPlacementScheme": "based on the extended 10/20 system",
@@ -17,5 +17,5 @@
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "ActiveTwo",
   "TaskDescription": "Listening to a continuous stream of four trisyllabic nonsense words (static visual condition of the parent study).",
-  "EpochLength": 0.9
+  "RecordingDescription": "Source epochs of 0.9 s (225 samples) are concatenated as a single BrainVision stream. Every epoch boundary is discontinuous."
 }

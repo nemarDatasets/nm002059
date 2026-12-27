@@ -1,4 +1,5 @@
 1.1.4	2026-12-27
+	- Refreshed NeuralReport for all 20 recordings and documented the discontinuous BrainVision storage layout.
 	- Restored BrainVision data and header links to the existing annex objects and stated the total channel count.
 	- Documented the 20 distinct OSF recordings, cited the published analysis and quoted the parent study on written consent.
 	- Aligned event samples and BrainVision markers to the nearest sample within each original epoch. Retained all 29,581 events.

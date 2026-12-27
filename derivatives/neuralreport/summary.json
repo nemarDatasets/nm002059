@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-23T19:40:02+00:00",
+  "generated_at": "2026-12-27T01:30:51+00:00",
   "dataset_id": "nm002059",
   "dataset_title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
   "modality": "eeg",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261223T193955Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261227T013044Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "c262b8413a114db1",
+      "cache_root": "bf73db688f84d1a5",
       "complete": true
     },
-    "generated_at": "2026-12-23T19:39:55+00:00",
-    "invocation_id": "167307a0932b402d8cf7caa106d450b1",
+    "generated_at": "2026-12-27T01:30:44+00:00",
+    "invocation_id": "ca8ceef927ab43559d181a96ff187240",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002227574586868286,
-        "overview": 0.0006591975688934326,
-        "data_volume": 0.0026407837867736816,
-        "study_overview": 0.25828148424625397,
-        "sensor3d": 0.00012427568435668945,
-        "events": 0.00924171507358551,
-        "evoked": 2.771615982055664e-06,
-        "decoding": 1.6242265701293945e-06,
-        "drop_grid": 1.8328428268432617e-06,
-        "encoding": 2.0265579223632812e-06,
-        "connectivity": 1.9073486328125e-06,
-        "config": 0.004445403814315796,
-        "runtime": 0.00011742115020751953
+        "verdict": 0.00021226704120635986,
+        "overview": 0.0006948262453079224,
+        "data_volume": 0.003974243998527527,
+        "study_overview": 0.27967122197151184,
+        "sensor3d": 0.00015288591384887695,
+        "events": 0.009636282920837402,
+        "evoked": 3.919005393981934e-06,
+        "decoding": 2.0116567611694336e-06,
+        "drop_grid": 2.4884939193725586e-06,
+        "encoding": 2.3543834686279297e-06,
+        "connectivity": 2.9355287551879883e-06,
+        "config": 0.004649430513381958,
+        "runtime": 0.00013786554336547852
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-23T19:39:55+00:00",
+      "recorded_at": "2026-12-27T01:30:44+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 1.6353880912065506,
-      "accounted_s": 1.528778150677681,
-      "overhead_s": 0.10660994052886963,
+      "total_s": 2.2000582814216614,
+      "accounted_s": 2.0873631983995438,
+      "overhead_s": 0.11269508302211761,
       "phases": {
-        "events loading (Study.run)": 1.183800533413887,
-        "events url map": 0.012928202748298645,
-        "figures build": 0.0009162425994873047,
-        "verdict": 0.00024355947971343994,
-        "report + figures": 0.33088961243629456
+        "events loading (Study.run)": 0.3906724750995636,
+        "events url map": 1.339976653456688,
+        "figures build": 0.001086398959159851,
+        "verdict": 0.0003155916929244995,
+        "report + figures": 0.3553120791912079
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261223T193955Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261227T013044Z_validation.single.html"
   },
   "failures": []
 }
