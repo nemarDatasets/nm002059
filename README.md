@@ -14,11 +14,11 @@ The analysis appears in [Lum et al. (2026), Language, Cognition and Neuroscience
 
 The parent study used a BioSemi ActiveTwo system at 512 Hz with a common mode sensor during acquisition. The deposited RELAX-cleaned files are average-referenced at 250 Hz. Each recording has 66 channels, comprising 64 scalp EEG channels and two mastoid channels (M1 and M2, classified as MISC).
 
-Each epoch spans 225 samples (0.9 s), with its last sample at 0.896 s. The conversion concatenated epochs without further filtering, resampling or re-referencing. **Treat every 225-sample boundary as a discontinuity.**
+Recordings contain 362 to 397 epochs each. Each epoch spans 225 samples (0.9 s), with its last sample at 0.896 s. The conversion concatenated epochs without further filtering, resampling or re-referencing. **Treat every 225-sample boundary as a discontinuity.**
 
 ## Events
 
-The event tables and BrainVision markers retain all 29,581 source events. Each fractional EEGLAB latency is assigned to the nearest sample within its original epoch. This keeps events near the edges inside that epoch. The `epoch` column starts at 1 and `sample` starts at 0. A word marker near an epoch edge can also appear in the adjacent epoch. Use the marker at the start of each epoch to identify the aligned word.
+The event tables and BrainVision markers retain all 29,581 source events. Each fractional EEGLAB latency is assigned to the nearest sample within its original epoch. This keeps events near the edges inside that epoch. The `epoch` column starts at 1 and `sample` starts at 0. A word marker near an epoch edge can also appear in the adjacent epoch. Each epoch starts with exactly one word onset. Use that marker to identify the aligned word, even when an eye event shares the same sample.
 
 The source script `Figure2.m` maps 112, 110, 105 and 111 to words 1, 2, 3 and 4 respectively. Other numeric codes retain their values and eye event labels retain their original wording.
 
@@ -31,6 +31,8 @@ Each participant has one `eeg/` directory containing the BrainVision triplet, EE
 Batterink, Mulgrew and Gibbings (2024), [accepted manuscript](https://hdl.handle.net/20.500.14721/15177), Participants section, report written consent for the parent experiment.
 
 > The experiment was undertaken with the understanding and written consent of each participant.
+
+The ethics information in the accepted manuscript is limited to written consent. Identifying an ethics committee or protocol number would require separate documentation.
 
 ## License
 

@@ -1,3 +1,9 @@
+1.1.5	2026-12-27
+	- Kept the parent study’s written consent statement in the README and removed it from EthicsApprovals.
+	- Removed the publication notice above the official CC-BY-4.0 license text.
+	- Clarified how to identify word onsets when eye events share the first sample of an epoch.
+	- Corrected the initial inventory. The 20 recordings contain 362 to 397 epochs each, totaling 7,717 epochs of 0.9 s and 1.92925 hours.
+
 1.1.4	2026-12-27
 	- Refreshed NeuralReport for all 20 recordings and documented the discontinuous BrainVision storage layout.
 	- Restored BrainVision data and header links to the existing annex objects and stated the total channel count.
