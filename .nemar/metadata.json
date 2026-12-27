@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
-  "description": "Cleaned, epoched EEG from 20 adults in the static visual control condition of an auditory statistical learning experiment. Participants were exposed to a continuous stream of four trisyllabic words. The recordings contain 7,717 epochs (66 channels, 250 Hz, RELAX-cleaned, average-referenced) and support analysis of beta power and phase synchronisation across syllable positions.",
-  "methods_description": "The parent study recorded EEG with a BioSemi ActiveTwo system at 512 Hz. The deposited files were cleaned with RELAX, epoched into 0.9 s segments, average-referenced and downsampled to 250 Hz. They have 64 scalp channels plus two mastoid channels. Epochs were concatenated and converted to BrainVision format with events retained from the EEGLAB event structure.",
+  "description": "This derivative dataset contains cleaned, epoched EEG from 20 adults in the static visual control condition of an auditory statistical learning experiment. Participants were exposed to a continuous stream of four trisyllabic words, and the data support analyses of beta power and phase synchronisation across syllable positions. The recordings were cleaned with RELAX, average-referenced, and converted to BIDS BrainVision format with all source events retained.",
+  "methods_description": "The parent study recorded EEG with a BioSemi ActiveTwo system at 512 Hz. The deposited RELAX-cleaned files are average-referenced at 250 Hz and contain 64 scalp channels plus two mastoid channels. Each recording has 362 to 397 epochs of 0.9 s (225 samples). Epochs were concatenated without further filtering, resampling or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,9 +23,7 @@
       "term": "phase synchronisation"
     },
     {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+      "term": "auditory perception"
     },
     {
       "term": "syllable"
@@ -70,5 +68,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "80ff7929e75a6a4a72560854d1722de3c307cb6b00e49d7ef697953d9745787a"
+  "source_hash": "d82ba7278c8b48989700348454ea863e095d4620dd113126fd3626e539d61dec"
 }
