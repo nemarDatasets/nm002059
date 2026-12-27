@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
-  "description": "This derivative dataset contains cleaned, epoched EEG from 20 adults in the static visual control condition of an auditory statistical learning experiment. Participants were exposed to a continuous stream of four trisyllabic words, and the data support analyses of beta power and phase synchronisation across syllable positions. The recordings were cleaned with RELAX, average-referenced, and converted to BIDS BrainVision format with all source events retained.",
-  "methods_description": "The parent study recorded EEG with a BioSemi ActiveTwo system at 512 Hz. The deposited RELAX-cleaned files are average-referenced at 250 Hz and contain 64 scalp channels plus two mastoid channels. Each recording has 362 to 397 epochs of 0.9 s (225 samples). Epochs were concatenated without further filtering, resampling or re-referencing.",
+  "description": "Cleaned, epoched EEG from 20 adults in the static visual control condition of an auditory statistical learning experiment. Participants were exposed to a continuous stream of four trisyllabic words. The derivative supports analysis of beta power and phase synchronisation across syllable positions. Recordings are RELAX-cleaned, average-referenced at 250 Hz, and contain 66 channels, with events retained from the source EEGLAB structure.",
+  "methods_description": "The parent study recorded EEG with a BioSemi ActiveTwo system at 512 Hz. The deposited files were cleaned and epoched with RELAX, average-referenced and downsampled to 250 Hz, with 64 scalp channels and two mastoid channels. Epochs of 0.9 s (225 samples) were concatenated and written as BrainVision files, with events retained from the EEGLAB event structure.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -68,5 +68,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "d82ba7278c8b48989700348454ea863e095d4620dd113126fd3626e539d61dec"
+  "source_hash": "d700cba24eaabc948f3a9eece96f7f97d1c8b3c9a1208c1d4dd3c45d4458bdc0"
 }
