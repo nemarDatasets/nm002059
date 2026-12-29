@@ -1,3 +1,6 @@
+1.1.7	2026-12-29
+  - Added the Western University Non-Medical Research Ethics Board approval (Project ID 112359) to EthicsApprovals and the README, quoted from Appendix D of Mulgrew's 2020 thesis on the parent experiment.
+
 1.1.6	2026-12-27
   - Replaced LICENSE with the official NEMAR publication CC-BY-4.0 license text.
 

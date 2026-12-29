@@ -32,7 +32,9 @@ Batterink, Mulgrew and Gibbings (2024), [accepted manuscript](https://hdl.handle
 
 > The experiment was undertaken with the understanding and written consent of each participant.
 
-The ethics information in the accepted manuscript is limited to written consent. Identifying an ethics committee or protocol number would require separate documentation.
+The committee approval is reproduced in Mulgrew, J.-J. (2020), [The Role of Neural Entrainment in Statistical Learning](https://hdl.handle.net/20.500.14721/30281), thesis, Western University, Appendix D: Ethics Approval, page 57 (PDF page 66). The thesis reports the same experiment (Western University, principal investigator Laura Batterink, static, congruent and incongruent visual conditions, there also called match and mismatch). The letter is addressed to Dr Laura Batterink and gives Project ID 112359, study title "Behavioral and EEG studies of language learning", application type "Continuing Ethics Review (CER) Form", approval issued 16 August 2019 and expiry 24 August 2020.
+
+> The Western University Non-Medical Research Ethics Board has reviewed this application. This study, including all currently approved documents, has been re-approved until the expiry date noted above.
 
 ## License
 

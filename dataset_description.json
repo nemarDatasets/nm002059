@@ -29,5 +29,8 @@
       "Description": "RELAX cleaning and epoching by the source authors (files P*_C3_2_RELAX.set)."
     }
   ],
-  "Version": "1.1.6"
+  "Version": "1.1.7",
+  "EthicsApprovals": [
+    "Western University Non-Medical Research Ethics Board (NMREB), Project ID 112359, 'Behavioral and EEG studies of language learning', principal investigator Laura Batterink; continuing ethics review approval issued 16 August 2019, expiring 24 August 2020."
+  ]
 }
