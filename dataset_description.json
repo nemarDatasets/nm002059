@@ -32,5 +32,6 @@
   "Version": "1.1.7",
   "EthicsApprovals": [
     "Western University Non-Medical Research Ethics Board (NMREB), Project ID 112359, 'Behavioral and EEG studies of language learning', principal investigator Laura Batterink; continuing ethics review approval issued 16 August 2019, expiring 24 August 2020."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm002059"
 }
