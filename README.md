@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002059-blue)](https://doi.org/10.82901/nemar.nm002059)
+
 # Beta power and phase synchronisation across syllable positions during auditory statistical learning
 
 This derivative contains cleaned, epoched EEG from 20 adults in the static visual condition of an auditory statistical learning experiment. The 20 BrainVision recordings contain 7,717 epochs and total 1.92925 hours.
