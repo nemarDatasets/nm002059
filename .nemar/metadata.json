@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Beta power and phase synchronisation across syllable positions during auditory statistical learning",
-  "description": "Cleaned, epoched EEG from 20 adults in the static visual control condition of an auditory statistical learning experiment. Participants were exposed to a continuous stream of four trisyllabic words. The recordings are RELAX-cleaned, average-referenced, 66-channel data at 250 Hz, with 7,717 epochs in total. The dataset supports analysis of beta power and phase synchronisation across syllable positions.",
-  "methods_description": "The parent study recorded EEG with a BioSemi ActiveTwo system at 512 Hz, using 64 scalp channels plus two mastoid channels. The deposited files were cleaned and epoched with RELAX, average-referenced and downsampled to 250 Hz. Each epoch is 0.9 s (225 samples) and starts at a word onset. The epochs were concatenated into BrainVision files with events retained.",
+  "description": "Cleaned, epoched EEG from 20 adults in the static visual control condition of an auditory statistical learning experiment. Participants were exposed to a continuous stream of four trisyllabic words. The data were used to analyse beta power and phase synchronisation across syllable positions. The derivative comprises 20 BrainVision recordings with 7,717 epochs (about 1.93 hours) and 66 channels.",
+  "methods_description": "The parent study recorded EEG with a BioSemi ActiveTwo system at 512 Hz. The deposited files were RELAX-cleaned, average-referenced, and downsampled to 250 Hz. Each recording has 64 scalp channels plus two mastoid channels and consists of 0.9 s epochs (225 samples) concatenated into continuous BrainVision files with events retained from the EEGLAB event structure.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,19 +17,16 @@
       "term": "statistical learning"
     },
     {
-      "term": "auditory perception"
-    },
-    {
       "term": "beta oscillations"
     },
     {
       "term": "phase synchronisation"
     },
     {
-      "term": "syllable"
+      "term": "auditory perception"
     },
     {
-      "term": "neural entrainment"
+      "term": "syllable position"
     }
   ],
   "related_identifiers": [
@@ -60,7 +57,7 @@
     "eeg"
   ],
   "sizes": [
-    "437 MB (42 files)"
+    "437 MB (41 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +68,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "f8a6450103a9410e3b3bd7c4edd25eb0a0f425e9dcf85682f43e12b011a8c1f1"
+  "source_hash": "c180a0d3baf28816b283844550d7132ba408be53adfaef8ba7dd4068b2798876"
 }
